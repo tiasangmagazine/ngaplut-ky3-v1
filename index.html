@@ -1,0 +1,97 @@
+<!-- Sơ đồ: Biển Hồ, dòng chính Mekong, kênh Phù Nam (giai đoạn I và II) và vùng Tứ Giác Long Xuyên. Đặt sau đoạn mở bài hoặc đầu mục "Kênh Phù Nam sẽ lấy đi bao nhiêu nước?" -->
+<figure style="margin:1.5em 0;padding:0">
+<svg viewBox="0 0 800 860" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sơ đồ minh họa Biển Hồ, sông Tonle Sap, sông Mekong, sông Bassac, kênh Phù Nam ra Kep và vùng Tứ Giác Long Xuyên" style="display:block;width:100%;height:auto;font-family:inherit">
+<defs>
+<filter id="pn-rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="6"/><feDisplacementMap in="SourceGraphic" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>
+<pattern id="pn-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#e9d9a8"/><line x1="0" y1="0" x2="0" y2="10" stroke="#c9a85a" stroke-width="3"/></pattern>
+<marker id="pn-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2f6f8f"/></marker>
+<marker id="pn-arrf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#8a6a3a"/></marker>
+</defs>
+<rect width="800" height="860" fill="#f4f1e6"/>
+<!-- biển -->
+<path d="M0,520 L120,560 L180,590 L235,640 L300,700 L420,800 L470,860 L0,860 Z" fill="#a9d0cc" filter="url(#pn-rough)"/>
+<text x="25" y="655" font-size="20" fill="#3d7c7a" font-style="italic">Vịnh Thái Lan</text>
+<!-- Tứ Giác Long Xuyên -->
+<path d="M228,626 L480,598 L540,712 L420,800 L300,700 Z" fill="url(#pn-hatch)" opacity=".85" filter="url(#pn-rough)"/>
+<text x="345" y="680" font-size="17" font-weight="700" fill="#7a5a1e" text-anchor="middle">Tứ Giác</text>
+<text x="345" y="700" font-size="17" font-weight="700" fill="#7a5a1e" text-anchor="middle">Long Xuyên</text>
+<!-- biên giới -->
+<path d="M210,614 L480,592 L560,575 L700,500 L790,420" stroke="#9a4a3a" stroke-width="2.5" stroke-dasharray="9 6" fill="none"/>
+<text x="640" y="490" font-size="13" fill="#9a4a3a" transform="rotate(-28 640 490)">Biên giới</text>
+<text x="600" y="380" font-size="22" fill="#9b9381" letter-spacing="3">CAMPUCHIA</text>
+<text x="640" y="650" font-size="22" fill="#9b9381" letter-spacing="3">VIỆT NAM</text>
+<!-- Biển Hồ: vùng ngập mùa lũ và mùa khô -->
+<ellipse cx="190" cy="175" rx="165" ry="78" transform="rotate(-38 190 175)" fill="#cfe6e2" stroke="#7fb8b4" stroke-width="1.5" stroke-dasharray="5 4" filter="url(#pn-rough)"/>
+<ellipse cx="200" cy="180" rx="92" ry="36" transform="rotate(-38 200 180)" fill="#6aa9a7" filter="url(#pn-rough)"/>
+<text x="200" y="185" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" transform="rotate(-38 200 180)">Biển Hồ</text>
+<text x="40" y="320" font-size="12.5" fill="#3d7c7a">Mặt hồ: ~2.200 km² mùa kiệt</text>
+<text x="40" y="337" font-size="12.5" fill="#3d7c7a">→ ~13.300 km² mùa lũ</text>
+<!-- sông Tonle Sap -->
+<path d="M268,238 C320,290 360,330 430,380" stroke="#4f97a6" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M300,262 L336,298" stroke="#2f6f8f" stroke-width="2.5" marker-start="url(#pn-arr)" marker-end="url(#pn-arr)" transform="translate(16,-18)"/>
+<text x="352" y="268" font-size="13" fill="#2f6f8f" font-weight="700">Tonle Sap đổi chiều</text>
+<text x="352" y="285" font-size="12" fill="#2f6f8f">mùa lũ: sông → hồ</text>
+<text x="352" y="300" font-size="12" fill="#2f6f8f">mùa khô: hồ → sông</text>
+<!-- Mekong dòng chính -->
+<path d="M700,10 C680,60 650,80 640,100 C610,180 560,250 500,310 C470,340 445,360 430,380" stroke="#4f97a6" stroke-width="11" fill="none" stroke-linecap="round"/>
+<circle cx="640" cy="100" r="7" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="655" y="96" font-size="15" font-weight="700" fill="#333">Kratie</text>
+<text x="655" y="114" font-size="12" fill="#555">trạm đo lưu lượng</text>
+<text x="578" y="262" font-size="15" fill="#2f6f8f" font-style="italic">Mekong</text>
+<!-- sông Tiền -->
+<path d="M430,380 C480,395 515,425 530,480 C542,525 552,560 560,578 C590,630 640,710 740,860" stroke="#4f97a6" stroke-width="9" fill="none" stroke-linecap="round"/>
+<!-- sông Hậu / Bassac -->
+<path d="M430,380 C440,400 445,420 452,450 C462,500 470,550 480,596 C500,650 520,690 540,712 C580,760 610,810 640,860" stroke="#4f97a6" stroke-width="7" fill="none" stroke-linecap="round"/>
+<text x="712" y="745" font-size="14" fill="#2f6f8f" font-style="italic" transform="rotate(55 712 745)">sông Tiền</text>
+<text x="585" y="815" font-size="14" fill="#2f6f8f" font-style="italic" transform="rotate(55 585 815)">sông Hậu</text>
+<text x="448" y="505" font-size="13" fill="#2f6f8f" font-style="italic" transform="rotate(80 448 505)">Bassac</text>
+<!-- Phnom Penh -->
+<circle cx="430" cy="380" r="8" fill="#333"/>
+<text x="400" y="372" font-size="15" font-weight="700" fill="#333" text-anchor="end">Phnom Penh</text>
+<!-- Tân Châu / Châu Đốc -->
+<circle cx="560" cy="578" r="6" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="572" y="602" font-size="14" font-weight="700" fill="#333">Tân Châu</text>
+<circle cx="480" cy="596" r="6" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="490" y="628" font-size="14" font-weight="700" fill="#333">Châu Đốc</text>
+<circle cx="540" cy="712" r="5" fill="#333"/>
+<text x="552" y="717" font-size="13" fill="#333">Long Xuyên</text>
+<circle cx="420" cy="800" r="5" fill="#333"/>
+<text x="432" y="822" font-size="13" fill="#333">Rạch Giá</text>
+<circle cx="235" cy="640" r="5" fill="#333"/>
+<text x="245" y="660" font-size="13" fill="#333">Hà Tiên</text>
+<!-- dòng lũ tràn -->
+<g stroke="#8a6a3a" stroke-width="2.5" fill="none" opacity=".85">
+<path d="M410,450 C395,490 375,520 360,555" marker-end="url(#pn-arrf)"/>
+<path d="M360,470 C345,505 320,530 305,565" marker-end="url(#pn-arrf)"/>
+<path d="M310,495 C295,520 270,545 258,575" marker-end="url(#pn-arrf)"/>
+<path d="M352,575 C342,595 332,612 325,632" stroke-dasharray="4 5" marker-end="url(#pn-arrf)"/>
+<path d="M298,585 C290,600 282,612 276,630" stroke-dasharray="4 5" marker-end="url(#pn-arrf)"/>
+</g>
+<!-- kênh Phù Nam -->
+<path d="M448,432 C400,470 330,520 260,555 C225,572 200,582 180,590" stroke="#c0392b" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M448,432 C400,470 330,520 260,555 C225,572 200,582 180,590" stroke="#fff" stroke-width="1.5" stroke-dasharray="6 6" fill="none"/>
+<path d="M516,424 C495,428 470,430 448,432" stroke="#7d1f16" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M516,424 C495,428 470,430 448,432" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 4" fill="none"/>
+<circle cx="516" cy="424" r="6" fill="#7d1f16"/>
+<text x="528" y="418" font-size="13" fill="#7d1f16" font-weight="700">Prek Takeo</text>
+<text x="528" y="434" font-size="12" fill="#7d1f16">GĐ I · ~21 km</text>
+<circle cx="448" cy="432" r="6" fill="#c0392b"/>
+<text x="466" y="468" font-size="13" fill="#c0392b" font-weight="700">Prek Po</text>
+<circle cx="180" cy="590" r="7" fill="#c0392b"/>
+<text x="170" y="580" font-size="15" font-weight="700" fill="#c0392b" text-anchor="end">Kep</text>
+<text x="215" y="500" font-size="16" font-weight="700" fill="#c0392b" transform="rotate(-27 215 500)">GĐ II · 151,6 km</text>
+<!-- chú thích -->
+<g font-size="13" fill="#333" transform="translate(-480,526)">
+<rect x="500" y="150" width="260" height="166" rx="6" fill="#fff" opacity=".85" stroke="#d8d2c0"/>
+<line x1="514" y1="174" x2="544" y2="174" stroke="#7d1f16" stroke-width="5"/><text x="554" y="178">Kênh Phù Nam GĐ I (~21 km)</text>
+<line x1="514" y1="200" x2="544" y2="200" stroke="#c0392b" stroke-width="5"/><text x="554" y="204">Kênh Phù Nam GĐ II (151,6 km)</text>
+<g transform="translate(0,26)">
+<line x1="514" y1="200" x2="544" y2="200" stroke="#8a6a3a" stroke-width="2.5"/><text x="554" y="204">Hướng lũ tràn qua biên giới</text>
+<line x1="514" y1="226" x2="544" y2="226" stroke="#8a6a3a" stroke-width="2.5" stroke-dasharray="4 5"/><text x="554" y="230">Lũ có thể bị bờ kênh chắn</text>
+<rect x="514" y="244" width="30" height="16" fill="url(#pn-hatch)"/><text x="554" y="257">Vùng có thể khô hơn</text>
+<text x="554" y="274" font-size="12" fill="#666">(&gt;1.300 km², theo Stimson)</text></g>
+</g>
+<text x="300" y="24" font-size="11.5" fill="#666" font-style="italic">Sơ đồ minh họa, không theo tỉ lệ. Vị trí, hướng tuyến kênh là gần đúng.</text>
+</svg>
+<figcaption style="font-size:.85em;color:#666;font-style:italic;margin-top:.5em;text-align:center">Biển Hồ ngậm nước mùa lũ, nhả nước mùa khô qua sông Tonle Sap. Kênh Phù Nam nối dòng chính Mekong (Prek Takeo) sang sông Bassac (giai đoạn I), rồi từ Bassac ra biển ở Kep (giai đoạn II), cắt ngang hướng lũ tràn về Tứ Giác Long Xuyên.</figcaption>
+</figure>
